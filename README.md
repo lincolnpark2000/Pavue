@@ -3,12 +3,15 @@
 </p>
 
 <p align="center">
-  <a href="https://testflight.apple.com/join/4VfwQqAR"><img src="images/testflight.png" width="32%" alt="免费加入 TestFlight 公测"></a>
-  <a href="https://t.me/PavueChat"><img src="images/chat.png" width="32%" alt="加入 Pavue TG 交流群"></a>
-  <a href="https://t.me/PavuePlayer"><img src="images/news.png" width="32%" alt="订阅 Pavue TG 公告频道"></a>
+  <a href="https://testflight.apple.com/join/4VfwQqAR"><img src="images/testflight.png" width="208" alt="免费加入 TestFlight 公测"></a>
+  <a href="https://t.me/PavueChat"><img src="images/chat.png" width="208" alt="加入 Pavue TG 交流群"></a>
+  <a href="https://t.me/PavuePlayer"><img src="images/news.png" width="208" alt="订阅 Pavue TG 公告频道"></a>
 </p>
 
-<p align="center"><strong><a href="https://pavue.liuy.art/">Pavue 官网</a></strong>　·　<a href="#点播与盘搜">点播与盘搜</a>　·　<a href="#支持来源">支持来源</a>　·　<a href="#播放体验">播放体验</a>　·　<a href="#字幕与弹幕">字幕与弹幕</a>　·　<a href="#多端体验">多端体验</a>　·　<a href="#免费安装">免费安装</a>　·　<a href="#常见问题">常见问题</a></p>
+<p align="center">
+  <strong><a href="https://pavue.liuy.art/">官方网站</a></strong> · <a href="#免费安装">免费安装</a> · <a href="#常见问题">常见问题</a> · <a href="https://pavue.liuy.art/privacy.html">隐私政策</a><br>
+  <a href="#点播与盘搜">点播与盘搜</a> · <a href="#支持来源">来源</a> · <a href="#播放体验">播放</a> · <a href="#字幕与弹幕">字幕</a> · <a href="#多端体验">多端</a>
+</p>
 
 **Pavue 是一款免费使用的视频播放器，支持 iPhone、iPad 和 Apple TV。** 连接家里的 NAS、媒体服务器和个人网盘，把分散的电影和剧集放进同一面海报墙。昨晚在客厅没看完的那一集，今天在路上接着看。
 
@@ -18,7 +21,7 @@
 
 [![点播和盘搜动态示意。选择《潮汐来信》第 7 集并切换线路，自动跳过剧照，在两个网盘找到视频。](images/episode.gif)](https://pavue.liuy.art/#online)
 
-<p align="center"><sub>《潮汐来信》为虚构示例</sub>　·　<a href="https://pavue.liuy.art/#online"><strong>去官网试试选集、换源和自动检查 →</strong></a></p>
+<p align="center"><sub>《潮汐来信》为虚构示例</sub> · <a href="https://pavue.liuy.art/#online"><strong>去官网试试选集、换源和自动检查 →</strong></a></p>
 
 ### 有点播订阅，直接选集
 
@@ -208,7 +211,7 @@
 
 <p align="center">
   <strong>想聊聊片库怎么搭、字幕怎么调？</strong><br>
-  <a href="https://t.me/PavueChat">加入 TG 交流群</a>　·　<a href="https://t.me/PavuePlayer">订阅 TG 公告频道</a>　·　<a href="https://pavue.liuy.art/#faq">官网使用帮助</a>
+  <a href="https://t.me/PavueChat">加入 TG 交流群</a> · <a href="https://t.me/PavuePlayer">订阅 TG 公告频道</a> · <a href="https://pavue.liuy.art/#faq">官网使用帮助</a>
 </p>
 
 <p align="center"><sub>界面来自演示片库，片名、海报和进度均为示例。<a href="images/credits.txt">素材说明</a>　·　<a href="https://pavue.liuy.art/privacy.html">隐私政策</a>　·　<a href="https://pavue.liuy.art/">Pavue 官网</a></sub></p>
