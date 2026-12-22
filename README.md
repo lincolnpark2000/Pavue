@@ -1,72 +1,214 @@
 <p align="center">
-  <a href="https://pavue.liuy.art/"><img src="images/pavue.png" width="88" height="88" alt="Pavue"></a>
-</p>
-
-<h1 align="center">Pavue · 免费视频播放器</h1>
-
-<p align="center">
-  <strong>iPhone、iPad 和 Apple TV 均可免费使用</strong><br>
-  把 NAS、网盘和媒体库放在一起，换个屏幕接着看。
+  <a href="https://pavue.liuy.art/"><img width="100%" src="images/pavue-cover.png" alt="Pavue 免费视频播放器 · 你的片库，随处开场 · iPhone、iPad 和 Apple TV"></a>
 </p>
 
 <p align="center">
-  <strong><a href="https://testflight.apple.com/join/4VfwQqAR">免费加入 TestFlight 公测</a></strong>
-  &nbsp; · &nbsp; <a href="https://pavue.liuy.art/">官方网站</a>
-  &nbsp; · &nbsp; <a href="https://t.me/PavueChat">TG 交流群</a>
-  &nbsp; · &nbsp; <a href="https://t.me/PavuePlayer">TG 公告频道</a>
+  <a href="https://testflight.apple.com/join/4VfwQqAR"><img src="images/testflight.png" width="32%" alt="免费加入 TestFlight 公测"></a>
+  <a href="https://t.me/PavueChat"><img src="images/chat.png" width="32%" alt="加入 Pavue TG 交流群"></a>
+  <a href="https://t.me/PavuePlayer"><img src="images/news.png" width="32%" alt="订阅 Pavue TG 公告频道"></a>
 </p>
 
-<p align="center">
-  <img src="images/home.jpg" width="31%" alt="Pavue 首页和继续观看">
-  <img src="images/library.jpg" width="31%" alt="按来源、年份和评分筛选海报墙">
-  <img src="images/detail.jpg" width="31%" alt="影片详情、续播和音轨选择">
-</p>
+<p align="center"><strong><a href="https://pavue.liuy.art/">Pavue 官网</a></strong>　·　<a href="#点播与盘搜">点播与盘搜</a>　·　<a href="#支持来源">支持来源</a>　·　<a href="#播放体验">播放体验</a>　·　<a href="#字幕与弹幕">字幕与弹幕</a>　·　<a href="#多端体验">多端体验</a>　·　<a href="#免费安装">免费安装</a>　·　<a href="#常见问题">常见问题</a></p>
 
-## 从找片到选集
+**Pavue 是一款免费使用的视频播放器，支持 iPhone、iPad 和 Apple TV。** 连接家里的 NAS、媒体服务器和个人网盘，把分散的电影和剧集放进同一面海报墙。昨晚在客厅没看完的那一集，今天在路上接着看。
 
-- **点播源**　添加自己的订阅，在「探索」里浏览影片。遇到某条线路播放不畅，可以换源接着看。
-- **盘搜**　接入自建的搜索服务，搜一次片名，按网盘筛选结果。展开分享目录，选中想看的那一集。
-- **分享链接**　把含提取码的整段分享文案粘贴到搜索框，就能选择文件。已有链接时无需配置盘搜。
-- **磁力链接**　在支持的网盘中查看文件列表，按需选择单集或批量转存，文件就绪后即可播放。
+## 点播与盘搜
 
-[在官网试试换源、选集和盘搜演示 →](https://pavue.liuy.art/#online)
+**片库里有第 6 集和第 8 集，偏偏少了第 7 集？** 在剧集详情里点「查找来源」，从其他片库、点播源或盘搜找到缺的一集。开启内置播放器自动连播，看完还能接回原来的片库。
 
-## 连接你的片库
+[![点播和盘搜动态示意。选择《潮汐来信》第 7 集并切换线路，自动跳过剧照，在两个网盘找到视频。](images/episode.gif)](https://pavue.liuy.art/#online)
 
-| 来源 | 支持的服务与方式 |
+<p align="center"><sub>《潮汐来信》为虚构示例</sub>　·　<a href="https://pavue.liuy.art/#online"><strong>去官网试试选集、换源和自动检查 →</strong></a></p>
+
+### 有点播订阅，直接选集
+
+在「来源管理 → 添加来源 → 点播源」添加 MacCMS、XPTV 或兼容的 TVBox 订阅。常看的站点可以置顶，不用的站点可以隐藏。
+
+- **多个站点一起搜**　同一部作品的不同来源合并展示。按画质挑选，也可以切到「仅网盘」。
+- **换条线路接着看**　在详情页点「换源」，查看线路检测结果。匹配到相同集数时就能接着看当前这一集。
+- **收藏和追剧**　在「探索」按分类浏览片单，收藏喜欢的剧集，把常看的订阅放到首页。
+
+### 只知道片名，用盘搜找
+
+在「添加来源 → NAS 服务」连接自建盘搜。输入片名，或从影片详情发起搜索，就能一起查找多个网盘的分享。
+
+1. **筛选网盘。** 相同分享自动去重，优先显示已登录网盘的结果，再综合片名、画质和更新时间排序。
+2. **自动检查。** 跳过只有图片的分享，找到第一条含视频的结果就停下。检查过程不会转存文件。
+3. **展开选集。** 打开目录选择视频，想换一个版本就点「继续检查」。
+
+手机和平板公测版还可以接入「云端搜索」，从全局搜索或影片详情中查找。
+
+### 手里已有链接，直接粘贴
+
+| 手里有什么 | 在 iPhone 或 iPad 上怎么用 |
 | --- | --- |
-| 媒体服务器 | Emby、Jellyfin、Plex、Silo、DLNA |
-| NAS 和共享目录 | SMB、WebDAV、NFS、SFTP、FTP、FTPS、AList、OpenList、CloudDrive2 |
-| 个人网盘 | 115、夸克、阿里云盘、百度网盘、天翼云盘、移动云盘、123 云盘、UC、光鸭云盘、迅雷、OneDrive |
-| 本地与离线 | 在 iPhone、iPad 上打开本地视频，提前下载支持离线播放的影片或剧集 |
-| 直播与音乐 | IPTV 支持 M3U、分组 TXT、Xtream 和 XMLTV 节目单。音乐库支持 Navidrome、Subsonic、OpenSubsonic |
+| 分享文案和提取码 | 整段粘贴到搜索框，展开目录选视频。无需配置盘搜，原文和提取码不会写入搜索历史。 |
+| 磁力链接 | 先用支持的网盘读取文件列表，再选一集或批量转存。文件就绪后即可播放。 |
+| 视频直链 | 打开「添加来源」，直接输入视频地址。 |
 
-## 播放时，按自己的习惯来
+<details>
+<summary><strong>哪些网盘支持磁力选集、批量转存和解压？</strong></summary>
+
+- **读取文件清单**　光鸭云盘、夸克、123 云盘和迅雷。
+- **多集转存**　115 网盘、夸克、123 云盘和光鸭云盘。迅雷仅支持已确认只有一个文件的磁力链接。
+- **云解压**　符合条件的单卷压缩包可以使用 115 云解压。
+
+部分分享会临时转存到 `Pavue_Temp`，磁力文件转存到 `Pavue_Magnets`。请把需要保留的文件移出临时目录，批量转存的合集需自行清理。
+
+</details>
+
+## 支持来源
+
+可以沿用原来的文件夹结构，也可以扫描目录建立智能媒体库。手机和平板支持为同一个网盘添加多个账号，单独指定分享播放账号。
+
+[![Pavue 中文界面：添加来源、网盘管理和磁力链接选择网盘](images/connections.png)](https://pavue.liuy.art/#sources)
+
+| 片子放在哪里 | 可以连接什么 |
+| --- | --- |
+| 媒体服务器 | Emby、Jellyfin、Plex、Silo 和局域网 DLNA 设备。可选择要显示和搜索的媒体库。 |
+| NAS 与共享目录 | SMB、WebDAV、NFS、SFTP、FTP、FTPS、AList、OpenList、CloudDrive2。 |
+| 个人网盘 | 115 网盘、夸克、阿里云盘、百度网盘、天翼云盘、移动云盘、123 云盘、UC、光鸭云盘、迅雷。OneDrive 可用自己的 Microsoft 应用 ID 接入。 |
+| 本机与 iCloud 云盘 | 从 iPhone 和 iPad 的「文件」中打开视频，或授权访问云盘目录。 |
+| 无线传片 | 在同一局域网内传片。Apple TV 支持用手机扫码上传。 |
+
+**让常用来源一步就到。** 在「首页来源切换」里排列入口，让 SMB、WebDAV 或 OpenList 直接打开文件夹或海报墙。网盘账号、点播订阅、直播和盘搜也能放在首页左上角。浏览 115 视频时，还可以在本机提取预览图。
+
+## 片库与探索
 
 <p align="center">
-  <img src="images/playback.jpg" width="95%" alt="横屏播放器中的进度条、倍速、字幕、音频和片头片尾控制">
+  <img src="images/home.jpg" width="31%" alt="从首页继续播放">
+  <img src="images/library.jpg" width="31%" alt="在海报墙按来源、年份、评分和类型筛选">
+  <img src="images/detail.jpg" width="31%" alt="影片详情、演职人员和续播位置">
 </p>
 
-- **画质与声音**　支持 MKV、MP4、HLS、未加密的蓝光原盘等，兼容 HDR10、HLG 和部分 Dolby Vision 格式。夜间观看可开启对白增强或动态范围压缩。
-- **双语字幕**　匹配外挂字幕，分别调整主副字幕的位置、样式和延迟。没有字幕时，可在支持的设备上用 Whisper 或 Apple 语音模型生成字幕。
-- **翻译与弹幕**　支持边播边译、整轨翻译和按剧集匹配弹幕。弹幕的速度、密度和显示区域都可以调。
-- **追剧与续播**　切换版本、音轨、倍速和章节，标记片头片尾。开启同步后，回到家也能在 Apple TV 接着看。
-- **家庭与多设备**　给家人建立独立档案，分别管理片库、播放偏好和儿童限制。可使用 iCloud 同步或 WebDAV 备份。
+**一面海报墙，多个片库。** 电影和剧集一起浏览，家庭录像单独保留。自动匹配海报、简介和分季信息，也能读取本地 NFO 和图片。遇到同名影片，可以手动重新匹配。
+
+**今晚看什么？** 按片名跨库搜索，用年份、类型、评分和观看状态缩小范围。在豆瓣和 TMDB 榜单中开启「只看已入库」，点进详情看剧照、演员和预告片。
+
+**追番与求片。** 在「探索」浏览 Bangumi 目录，把喜欢的榜单放到首页。家里配置了 Seerr 时，遇到还没入库的电影或缺少的某一季，可以直接发起求片请求。
+
+## 播放体验
+
+[![Pavue 横屏播放界面，显示倍速、字幕、音频、画面适配和片头片尾控制](images/playback.jpg)](https://pavue.liuy.art/#features)
+
+- **画面与声音**　在兼容设备上播放 HDR 影片和蓝光原盘。夜里可以打开对白增强或动态范围压缩，减少频繁调音量的麻烦。
+- **选集与跳转**　播放中就能切换版本、音轨、画面比例和倍速，也能换季、选集、跳章节。为剧集标记一次片头结束位置，后续集数可以沿用。
+- **控制栏与手势**　默认、简约、极简三种控制栏可选。手机和平板支持锁定触控，切到后台也能继续听。
+
+<details>
+<summary><strong>展开查看视频格式、蓝光原盘、HDR 和音频支持</strong></summary>
+
+| 类别 | 支持范围 |
+| --- | --- |
+| 容器与流媒体 | MKV、MP4、M4V、MOV、WebM、AVI、TS、M2TS、HLS |
+| 视频编码 | H.264、HEVC、AV1、VP9、MPEG-2、VC-1 等 |
+| 蓝光与 DVD | 未加密的蓝光和 DVD ISO、蓝光 BDMV 文件夹。主影片播放与完整原盘菜单的支持范围有差异。 |
+| 高动态范围 | HDR10、HDR10+、HLG、部分 Dolby Vision 格式 |
+| 音频 | AAC、AC-3、E-AC-3、TrueHD、DTS、DTS-HD MA、FLAC、ALAC、Opus 等 |
+
+实际效果取决于片源、播放引擎、设备、显示器、音响和服务器转码设置。多声道解码与音频源码直通、高度声道支持需分别确认。
+
+</details>
+
+## 字幕与弹幕
+
+![海岸灯塔双语字幕示意，支持切换原文、双语和译文](images/bilingual.jpg)
+
+| 观看时遇到的情况 | 可以这样做 |
+| --- | --- |
+| 没找到字幕 | 自动匹配 SRT、ASS、SSA、VTT 等外挂字幕，或通过 OpenSubtitles 搜索。 |
+| 片源没有字幕 | 在支持的设备上，用 Whisper 或 Apple 语音模型在本机转写音轨。 |
+| 想对照原文 | 边播边译或翻译整条字幕轨，切换原文、双语和译文，分别调整主副字幕的样式、位置和延迟。 |
+| 想听译文 | 使用 Apple 本机翻译，或接入 DeepSeek、豆包、OpenAI、Gemini、DeepL 等服务。语音译播可用豆包同声传译。 |
+| 想看弹幕 | 按剧集匹配弹幕，调节速度、密度、区域和时间偏移。手机和平板还能导入 XML、JSON，连接 Emby 或 Jellyfin 弹幕插件和自定义接口。 |
+
+## NAS、直播与音乐
+
+![NAS 续播、IPTV 节目单和音乐播放队列示意](images/library-live-music.jpg)
+
+**从 NAS 回到 Emby。** 直连自建 NAS 资源库，按分类、时间、下载和入库状态筛选。遇到「Emby 已入库」的作品，点「本地播放」匹配自己的版本，沿用原账号的进度。单文件 ED2K 视频还可通过 115 网盘、光鸭云盘或迅雷离线转存。
+
+**IPTV 直播与节目单。** 通过 M3U、分组 TXT 或 Xtream 添加频道，加载 XMLTV 节目单。按订阅或分组浏览，把常看的频道置顶或重新排序。直播功能仍在试验中。
+
+**音乐与播放队列。** 连接 Navidrome、Subsonic 或 OpenSubsonic，按歌手和专辑浏览，加入队列后锁屏继续听。移动端音乐和 Subsonic 接入可在 TestFlight 版体验。
+
+## 多端体验
+
+| 设备 | 适合怎么用 |
+| --- | --- |
+| **iPhone** | 左右拖动预览进度，双击快进或快退，上下滑动调节亮度和音量。通勤前下载几集，没网也能看。 |
+| **iPad** | 大屏浏览海报和剧照，打开画中画边看边做笔记。遇到喜欢的镜头，可以截取画面，带着时间点记下来。 |
+| **Apple TV** | 把常用功能放上侧边栏。遥控器选集、匹配弹幕、切换字幕和音轨，用配对的手机输入分享文案，也可以从手机或平板通过 AirPlay 投屏。 |
+
+[![我的、播放设置和同步与备份界面](images/my-pavue.png)](https://pavue.liuy.art/#devices)
+
+- **家人各有自己的片库。** 不同档案可设置独立的可见媒体库、播放偏好和儿童限制。常用功能能放进「我的」，本机文件和服务器也可放入带密码的私密空间。
+- **自己决定同步什么。** 用 iCloud 同步设置、来源、观影清单和支持的续播进度。可以单独开启「订阅链接与盘搜账号」同步，也能用 WebDAV 保存加密备份。
+- **记录看过的片子。** 连接 Trakt、Simkl 或 WeTrakr 记录观看历史，用 AniList 或 MyAnimeList 追番。
 
 ## 免费安装
 
+<p align="center">
+  <a href="https://testflight.apple.com/join/4VfwQqAR"><img src="images/invite.png" width="152" alt="Pavue 的 TestFlight 公测邀请二维码"></a><br>
+  <strong><a href="https://testflight.apple.com/join/4VfwQqAR">点这里免费加入 Pavue 公测</a></strong><br>
+  <sub>也可以用 iPhone 或 iPad 扫码加入</sub>
+</p>
+
 1. 在 iPhone 或 iPad 上安装 Apple 的 [TestFlight](https://apps.apple.com/app/id899247664)。
 2. 打开 [Pavue 公测邀请](https://testflight.apple.com/join/4VfwQqAR)，接受邀请并安装。Apple TV 使用同一 Apple 账户，在电视端的 TestFlight 中安装。
-3. 在手机或平板上打开「我的 → 来源管理」添加片库。还没准备好片库，也可以在首页选择「播放示例视频」试试手势和播放控制。
+3. 在手机或平板的「我的 → 来源管理」添加来源。Apple TV 从侧边栏「全部功能 → 来源与服务」进入。
 
-支持 iOS 18、iPadOS 18、tvOS 18 及以上版本。点播与盘搜介绍以 iPhone、iPad 公测版为例。功能随设备、版本和已连接的服务而异。
+**Pavue 播放器免费使用。** 支持 iOS 18、iPadOS 18、tvOS 18 及以上版本。公测名额和可用版本以邀请页为准。
 
-Pavue 播放器免费使用。请自行添加有权访问的内容和服务，播放器本身不提供影片、直播频道或订阅源。
+## 常见问题
 
-## 交流与反馈
+<details>
+<summary><strong>还没准备好片库，可以先试试吗？</strong></summary>
 
-[加入 TG 交流群](https://t.me/PavueChat) 讨论设置和使用技巧，或[订阅公告频道](https://t.me/PavuePlayer)查看更新。
+可以。在 iPhone 或 iPad 首页点「播放示例视频」，先体验手势和播放控制。Pavue 本身不提供影片、直播频道、订阅或网盘账号，请添加自己有权访问的内容。
 
-遇到播放问题，先看看[常见问题](https://pavue.liuy.art/#faq)。也可以在 [Issues](https://github.com/lincolnpark2000/Pavue/issues) 描述设备型号、系统和播放器版本、来源类型及复现步骤。公开反馈前，请遮盖账号、服务器地址、分享链接和提取码。
+</details>
 
-[官网](https://pavue.liuy.art/) · [隐私政策](https://pavue.liuy.art/privacy.html) · [演示素材说明](images/credits.txt)
+<details>
+<summary><strong>我该添加点播源、配置盘搜，还是直接粘贴链接？</strong></summary>
+
+有订阅、想按站点浏览片单，用点播源。已有自建搜索服务、想跨网盘按片名找，用盘搜。已经拿到分享链接，直接粘贴到搜索框即可。
+
+</details>
+
+<details>
+<summary><strong>为什么有些在线功能没有显示？</strong></summary>
+
+点播与盘搜以 iPhone、iPad 公测版为例。请确认设备已联网，当前使用有来源管理权限的非儿童档案。网盘分享、磁力、点播和 NAS 搜索还取决于所用版本和已连接服务。
+
+</details>
+
+<details>
+<summary><strong>分享链接、播放记录和离线文件会存在哪里？</strong></summary>
+
+粘贴的原文不写入搜索历史。播放后，在手机或平板的「观看历史 → 在线与分享」可以找回支持续播的内容，进度按档案保存在本机。下载的影片可在「已下载」中播放，媒体文件和离线下载不会通过 iCloud 同步到其他设备。
+
+</details>
+
+<details>
+<summary><strong>使用语音识别和字幕翻译时会发送哪些数据？</strong></summary>
+
+支持的设备可以使用本机语音识别，iPhone 和 iPad 还支持 Apple 本机翻译。使用在线识别或同声传译会将音频发给所选服务，在线翻译会发送字幕文字，可能包含上下文或影片资料。详见[隐私政策](https://pavue.liuy.art/privacy.html)。
+
+</details>
+
+<details>
+<summary><strong>播放有问题，怎样反馈？</strong></summary>
+
+请附上设备型号、系统和播放器版本、来源类型及复现步骤。可在 TestFlight 反馈、[提交 GitHub Issue](https://github.com/lincolnpark2000/Pavue/issues) 或[发邮件给开发者](mailto:liuyang.cgart@gmail.com)。公开反馈前，请遮盖账号、服务器地址、分享链接和提取码。
+
+</details>
+
+---
+
+<p align="center">
+  <strong>想聊聊片库怎么搭、字幕怎么调？</strong><br>
+  <a href="https://t.me/PavueChat">加入 TG 交流群</a>　·　<a href="https://t.me/PavuePlayer">订阅 TG 公告频道</a>　·　<a href="https://pavue.liuy.art/#faq">官网使用帮助</a>
+</p>
+
+<p align="center"><sub>界面来自演示片库，片名、海报和进度均为示例。<a href="images/credits.txt">素材说明</a>　·　<a href="https://pavue.liuy.art/privacy.html">隐私政策</a>　·　<a href="https://pavue.liuy.art/">Pavue 官网</a></sub></p>
