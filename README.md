@@ -14,7 +14,11 @@
   <a href="#字幕翻译与智能语音识别">字幕翻译与智能语音识别</a> · <a href="#多端体验">多端体验</a>
 </p>
 
-**Pavue 是一款免费使用的视频播放器，支持 iPhone、iPad 和 Apple TV。** 连接家里的 NAS、媒体服务器和个人网盘，把分散的电影和剧集放进同一面海报墙。有外语字幕就用[边播边译或整轨翻译](#字幕翻译与智能语音识别)，没有字幕也能用[智能语音识别](#speech-captions)生成双语字幕。
+<p align="center">
+  <strong>完全免费的视频播放器 · 无内购 · 无订阅 · 无广告</strong>
+</p>
+
+**Pavue 是一款完全免费的视频播放器，支持 iPhone、iPad 和 Apple TV——无内购、无订阅、无广告。** 连接家里的 NAS、媒体服务器和个人网盘，把分散的电影和剧集放进同一面海报墙。有外语字幕就用[边播边译或整轨翻译](#字幕翻译与智能语音识别)，没有字幕也能用[智能语音识别](#speech-captions)生成双语字幕。
 
 ## 支持来源
 
@@ -247,9 +251,16 @@ Pavue 会在本机检测人声，增强发给同传服务的对白，不改变�
 2. 打开 [Pavue 公测邀请](https://testflight.apple.com/join/4VfwQqAR)，接受邀请并安装。Apple TV 使用同一 Apple 账户，在电视端的 TestFlight 中安装。
 3. 在手机或平板的「我的 → 来源管理」添加来源。Apple TV 从侧边栏「全部功能 → 来源与服务」进入。
 
-**Pavue 播放器免费使用。** 支持 iOS 18、iPadOS 18、tvOS 18 及以上版本。公测名额和可用版本以邀请页为准。
+**Pavue 播放器完全免费使用，无内购、无订阅、无广告，参加公测也完全免费。** 支持 iOS 18、iPadOS 18、tvOS 18 及以上版本。公测名额和可用版本以邀请页为准。
 
 ## 常见问题
+
+<details open>
+<summary><strong>Pavue 是免费的播放器吗？</strong></summary>
+
+是的。Pavue 是一款完全免费的视频播放器，无内购、无订阅、无广告，参加 TestFlight 公测也完全免费。
+
+</details>
 
 <details>
 <summary><strong>还没准备好片库，可以先试试吗？</strong></summary>
