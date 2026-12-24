@@ -10,7 +10,7 @@
 
 <p align="center">
   <strong><a href="https://pavue.liuy.art/">官方网站</a></strong> · <a href="#免费安装">免费安装</a> · <a href="#常见问题">常见问题</a> · <a href="https://pavue.liuy.art/privacy.html">隐私政策</a><br>
-  <a href="#支持来源">支持来源</a> · <a href="#点播与盘搜">点播与盘搜</a> · <a href="#播放体验">播放体验</a><br>
+  <a href="#片库与探索">片库与探索</a> · <a href="#支持来源">支持来源</a> · <a href="#点播与盘搜">点播与盘搜</a> · <a href="#播放体验">播放体验</a><br>
   <a href="#字幕翻译与智能语音识别">字幕翻译与智能语音识别</a> · <a href="#多端体验">多端体验</a>
 </p>
 
@@ -19,6 +19,22 @@
 </p>
 
 **Pavue 是一款完全免费的视频播放器，支持 iPhone、iPad 和 Apple TV——无内购、无订阅、无广告。** 连接家里的 NAS、媒体服务器和个人网盘，把分散的电影和剧集放进同一面海报墙。有外语字幕就用[边播边译或整轨翻译](#字幕翻译与智能语音识别)，没有字幕也能用[智能语音识别](#speech-captions)生成双语字幕。
+
+## 片库与探索
+
+<p align="center">
+  <img src="images/home.jpg" width="31%" alt="《辛特尔》首页和继续观看">
+  <img src="images/library.jpg" width="31%" alt="开放电影海报与观看进度">
+  <img src="images/detail.jpg" width="31%" alt="《春》的影片简介、剧照和续播位置">
+</p>
+
+<p align="center"><sub>首页 · 海报墙 · 影片详情<br>Blender Open Movies © Blender Foundation | studio.blender.org · CC BY 3.0 / 4.0 · <a href="images/credits.txt">影片署名</a></sub></p>
+
+**一面海报墙，多个片库。** 电影和剧集一起浏览，家庭录像单独保留。自动匹配海报、简介和分季信息，也能读取本地 NFO 和图片。遇到同名影片，可以手动重新匹配。
+
+**今晚看什么？** 按片名跨库搜索，用年份、类型、评分和观看状态缩小范围。在豆瓣和 TMDB 榜单中开启「只看已入库」，点进详情看剧照、演员和预告片。
+
+**追番与求片。** 在「探索」浏览 Bangumi 目录，把喜欢的榜单放到首页。家里配置了 Seerr 时，遇到还没入库的电影或缺少的某一季，可以直接发起求片请求。
 
 ## 支持来源
 
@@ -90,23 +106,9 @@
 
 </details>
 
-## 片库与探索
-
-<p align="center">
-  <img src="images/home.jpg" width="31%" alt="从首页继续播放">
-  <img src="images/library.jpg" width="31%" alt="在海报墙按来源、年份、评分和类型筛选">
-  <img src="images/detail.jpg" width="31%" alt="影片详情、演职人员和续播位置">
-</p>
-
-**一面海报墙，多个片库。** 电影和剧集一起浏览，家庭录像单独保留。自动匹配海报、简介和分季信息，也能读取本地 NFO 和图片。遇到同名影片，可以手动重新匹配。
-
-**今晚看什么？** 按片名跨库搜索，用年份、类型、评分和观看状态缩小范围。在豆瓣和 TMDB 榜单中开启「只看已入库」，点进详情看剧照、演员和预告片。
-
-**追番与求片。** 在「探索」浏览 Bangumi 目录，把喜欢的榜单放到首页。家里配置了 Seerr 时，遇到还没入库的电影或缺少的某一季，可以直接发起求片请求。
-
 ## 播放体验
 
-[![Pavue 横屏播放界面，显示倍速、字幕、音频、画面适配和片头片尾控制](images/playback.jpg)](https://pavue.liuy.art/#features)
+[![Pavue 横屏播放《辛特尔》，显示倍速、字幕、音频、画面适配和片头片尾控制](images/playback.jpg)](https://pavue.liuy.art/#features)
 
 - **画面与声音**　在兼容设备上播放 HDR 影片和蓝光原盘。夜里可以打开对白增强或动态范围压缩，减少频繁调音量的麻烦。
 - **选集与跳转**　播放中就能切换版本、音轨、画面比例和倍速，也能换季、选集、跳章节。为剧集标记一次片头结束位置，后续集数可以沿用。
@@ -134,6 +136,16 @@
 **有外语字幕，可以边播边译，也可以一次翻完整条字幕。没有字幕，Pavue 可以从影片对白生成字幕，再翻译成你熟悉的语言。**
 
 在 iPhone、iPad 播放时点「字幕」。在 Apple TV 上，按遥控器确认键，打开「字幕 → 字幕工具」。
+
+### 字幕如何避开控制栏
+
+<p align="center">
+  <img src="images/bilingual.jpg" width="49%" alt="《辛特尔》英文和中文字幕在画面底部">
+  <img src="images/controls.jpg" width="49%" alt="调出播放控制栏后，两行字幕移到画面上方">
+</p>
+<p align="center"><sub>《辛特尔》同一镜头，Pavue 加载中、英两条 SRT 字幕。调出控制栏，两行字幕一起上移。</sub></p>
+
+<p align="center"><a href="https://pavue.liuy.art/#sintel">去官网切换双语字幕、字幕避让和弹幕截图 →</a></p>
 
 ### 边播边译 · 看到哪，译到哪
 
@@ -211,6 +223,10 @@ Pavue 会在本机检测人声，增强发给同传服务的对白，不改变�
 
 ### 字幕样式与弹幕
 
+![《辛特尔》播放截图，彩色弹幕在上方，双语字幕在下方](images/comments.jpg)
+
+<p align="center"><sub>在 iPhone 模拟器中播放《辛特尔》，同时载入本地 XML 示例弹幕与两条字幕。</sub></p>
+
 - **字幕搜索与校准**　自动匹配同名 SRT、ASS、SSA、VTT 等外挂字幕，或用 OpenSubtitles 搜索。可以选择主副字幕，调整样式、位置和延迟。
 - **按剧集匹配弹幕**　搜索时按服务查看结果，选剧名后定位分集。可调节字体、描边、透明度、速度、密度、显示区域和时间偏移。
 - **接入自己的弹幕**　支持 Emby、Jellyfin 弹幕插件和自定义接口。手机和平板可以导入 XML 或 JSON 文件，Apple TV 支持通过直链导入。
@@ -226,6 +242,12 @@ Pavue 会在本机检测人声，增强发给同传服务的对白，不改变�
 **音乐与播放队列。** 连接 Navidrome、Subsonic 或 OpenSubsonic，按歌手和专辑浏览，加入队列后锁屏继续听。移动端音乐和 Subsonic 接入可在 TestFlight 版体验。
 
 ## 多端体验
+
+<p align="center">
+  <img src="images/tablet.jpg" width="28%" alt="iPad 首页，日落下的《辛特尔》与最近更新">
+  <img src="images/tv.jpg" width="66%" alt="Apple TV 首页，继续观看《春》">
+</p>
+<p align="center"><sub>iPad 上浏览《辛特尔》　·　Apple TV 上继续看《春》　·　<a href="images/spring.jpg">查看 iPad 影片详情与剧照</a></sub></p>
 
 | 设备 | 适合怎么用 |
 | --- | --- |
@@ -311,4 +333,4 @@ Pavue 会在本机检测人声，增强发给同传服务的对白，不改变�
   <a href="https://t.me/PavueChat">加入 TG 交流群</a> · <a href="https://t.me/PavuePlayer">订阅 TG 公告频道</a> · <a href="https://pavue.liuy.art/#faq">官网使用帮助</a>
 </p>
 
-<p align="center"><sub>界面来自演示片库，片名、海报和进度均为示例。<a href="images/credits.txt">素材说明</a>　·　<a href="https://pavue.liuy.art/privacy.html">隐私政策</a>　·　<a href="https://pavue.liuy.art/">Pavue 官网</a></sub></p>
+<p align="center"><sub>三端截图来自 Pavue 模拟器。观看进度和弹幕为示例，影片不随应用提供。<br><a href="images/credits.txt">素材说明</a>　·　<a href="https://pavue.liuy.art/privacy.html">隐私政策</a>　·　<a href="https://pavue.liuy.art/">Pavue 官网</a></sub></p>
